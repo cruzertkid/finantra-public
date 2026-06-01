@@ -1,0 +1,108 @@
+{
+  "theme": "Light",
+  "archetype": "Archetype 1: Organic & Earthy",
+  "design_philosophy": "Calm, modular, and action-oriented. We avoid generic fintech-bro aesthetics by replacing harsh blues/purples with grounded, natural colors. The goal is to make wealth-building feel like nurturing a garden—steady, secure, and clear. Every pixel must feel precise and intentional.",
+  "typography": {
+    "headings": {
+      "font_family": "Cabinet Grotesk",
+      "weights": ["500", "700", "800"],
+      "usage": "Use tight letter spacing (tracking-tight) for large numbers (Net Worth) and main section headers. DO NOT use generic sans like Inter."
+    },
+    "body": {
+      "font_family": "IBM Plex Sans",
+      "weights": ["400", "500", "600"],
+      "usage": "Used for all transaction tables, charts, and dense data. Offers excellent tabular figures for currency alignment."
+    },
+    "mono": {
+      "font_family": "IBM Plex Mono",
+      "usage": "Use for the Financial Freedom Index ratio, timestamps, and AI Advisor system text."
+    }
+  },
+  "colors": {
+    "background": {
+      "primary": "#F7F6F2", 
+      "secondary": "#FFFFFF",
+      "tertiary": "#EBE9E1"
+    },
+    "text": {
+      "primary": "#1A1D1A",
+      "secondary": "#5C665C",
+      "tertiary": "#8A948A"
+    },
+    "brand": {
+      "primary": "#1E4D3B",
+      "primary_hover": "#163A2C",
+      "accent": "#C45B42",
+      "accent_hover": "#A64B35"
+    },
+    "semantic": {
+      "success": "#2D6A4F",
+      "warning": "#E9C46A",
+      "danger": "#C45B42",
+      "info": "#457B9D"
+    }
+  },
+  "components": {
+    "card": {
+      "style": "The 'Tactile' variant. Flat background (bg-white), 1px subtle border (border-[#EBE9E1]), no default shadow. On hover, slight lift with subtle shadow. Ensure internal padding is generous.",
+      "padding": "p-6 md:p-8",
+      "radius": "rounded-sm"
+    },
+    "button": {
+      "primary": "bg-[#1E4D3B] text-white hover:bg-[#163A2C] transition-colors rounded-sm px-4 py-2 font-medium tracking-wide",
+      "secondary": "bg-transparent border border-[#1E4D3B] text-[#1E4D3B] hover:bg-[#F7F6F2] rounded-sm px-4 py-2 transition-colors",
+      "ghost": "hover:bg-[#EBE9E1] text-[#5C665C] hover:text-[#1A1D1A] rounded-sm transition-colors"
+    },
+    "navigation": {
+      "style": "Vertical collapsible sidebar or top sticky header with glassmorphism (backdrop-blur-xl bg-[#F7F6F2]/80) and 1px bottom border. Links must explicitly define hover colors."
+    },
+    "charts": {
+      "style": "Use Recharts or Shadcn Charts. Line/Area charts for Net Worth Trend should use smooth curves (monotone) with a subtle gradient fill (from #1E4D3B to transparent). Ensure axes use tabular nums."
+    }
+  },
+  "layout_and_spacing": {
+    "grid_system": "MODE B: The 'Control Room' grid. Tight gaps (gap-4 or gap-6) for dashboards. Use col-span logic to create visual hierarchy.",
+    "general": "Generous internal padding (p-6 or p-8) for containers to prevent text collision. Mobile-first grid-cols-1."
+  },
+  "motion_and_interaction": {
+    "hover_states": "All interactive elements must explicitly define hover colors (e.g., hover:bg-[#163A2C] hover:text-white). Focus states must have higher contrast.",
+    "transitions": "Use specific properties: transition: transform 0.2s ease, opacity 0.2s ease. NO generic 'transition-all'."
+  },
+  "accessibility_and_testing": {
+    "contrast": "Ensure minimum 4.5:1 ratio for normal text. Use APCA standards.",
+    "testing": "All interactive and key informational elements MUST include a data-testid attribute in kebab-case based on their role (e.g., data-testid='submit-transaction-btn')."
+  },
+  "media": {
+    "image_urls": [
+      {
+        "url": "https://images.unsplash.com/photo-1765810655660-c3e907524d1e",
+        "category": "empty_state",
+        "description": "Minimalist bonsai tree to be used for 'No transactions yet' or 'Wealth building' empty states, reinforcing the organic growth theme."
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1560250097-0b93528c311a",
+        "category": "ai_advisor_avatar",
+        "description": "Professional financial advisor portrait to be used as the avatar in the AI Financial Advisor chat panel."
+      }
+    ]
+  },
+  "icons": {
+    "library": "@phosphor-icons/react",
+    "installation": "yarn add @phosphor-icons/react",
+    "style": "Use the 'duotone' weight for a high-end, layered look on dashboard widgets."
+  },
+  "instructions_to_main_agent": [
+    "Language is strictly Indonesian (Bahasa Indonesia) for all labels, text, and placeholders.",
+    "Currency formatting MUST use IDR (Rupiah), e.g., Rp 15.000.000. Use tabular nums for all currency displays.",
+    "DO NOT use generic fonts like 'Inter', 'Roboto', or 'Open Sans'. Use 'Cabinet Grotesk' for headings and 'IBM Plex Sans' for body.",
+    "Avoid purple/violet and generic neon gradients entirely.",
+    "Use Javascript (.js/.jsx) for all components, NO Typescript.",
+    "Use Shadcn components heavily, but customize them to remove the default 'Vercel-look'. Overwrite border-radius to `rounded-sm` or `rounded-none` for a sharper, premium financial feel.",
+    "Implement the Dashboard Financial Freedom Index as a visual gauge or prominent bold metric widget (Passive Income / Monthly Expense).",
+    "Net Worth Trend chart should be implemented using Recharts (Line/Area chart).",
+    "Build the Cash Flow Tracker to show Income vs Expense breakdown with explicit Active/Passive split.",
+    "Financial Goals tracker (Emergency Fund, Education Fund 2036, Retirement Fund) must use sleek progress bars.",
+    "All forms (Add Transaction, Asset, Liability, Goal) should be placed inside Shadcn Dialogs or Sheets to avoid cluttering the main view.",
+    "Ensure every interactive element has a `data-testid` attribute (e.g., data-testid='add-asset-form-submit')."
+  ]
+}

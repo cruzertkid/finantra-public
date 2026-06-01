@@ -21,3 +21,19 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+
+# Environment variables dasar (Wajib)
+.env
+.env.*
+
+# Konfigurasi Editor Lokal / IDE (Mencegah path komputer lokal terekspos)
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.code-workspace
+.vscode

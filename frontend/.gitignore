@@ -10,6 +10,7 @@
 
 # production
 /build
+/dist
 
 # misc
 .DS_Store
@@ -21,11 +22,13 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.eslintcache
 
 
 # Environment variables dasar (Wajib)
 .env
 .env.*
+!.env.example
 
 # Konfigurasi Editor Lokal / IDE (Mencegah path komputer lokal terekspos)
 .vscode/

@@ -1,0 +1,39 @@
+# ==========================================
+# Finantra Root .gitignore
+# ==========================================
+
+# Kredensial dan Environment Variables (Sangat Kritis!)
+.env
+.env.*
+!.env.example
+
+# Python / Backend (FastAPI, Pytest, Motor)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments Python
+venv/
+env/
+.venv/
+
+# Node / Frontend (Sebagai pengaman tambahan di root)
+node_modules/
+build/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE / OS / Editor Lokal
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Report / Log lokal (opsional, jika Anda tidak ingin mengupload hasil test lokal)
+# test_reports/
